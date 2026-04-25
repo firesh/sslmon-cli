@@ -91,6 +91,10 @@ $ sslmon ssl sslmon.dev
 | macOS | amd64, arm64 |
 | Windows | amd64 |
 
+## Related Projects
+
+- [sslmon-mcp](https://github.com/firesh/sslmon-mcp) — MCP server for the same domain/SSL queries, integrates directly with AI tools like Claude, Gemini, and Qwen.
+
 ## License
 
 MIT

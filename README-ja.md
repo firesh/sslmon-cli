@@ -91,6 +91,10 @@ $ sslmon ssl sslmon.dev
 | macOS | amd64, arm64 |
 | Windows | amd64 |
 
+## 関連プロジェクト
+
+- [sslmon-mcp](https://github.com/firesh/sslmon-mcp) — 同じドメイン/SSL照会のMCPサーバー、Claude、Gemini、QwenなどのAIツールと直接統合。
+
 ## ライセンス
 
 MIT
